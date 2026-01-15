@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <PathDelim Value="\"/>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="interprete.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <CursorPos Y="7"/>
+        <UsageCount Value="186"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="analizadorlexico.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="AnalizadorLexico"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="29"/>
+        <CursorPos Y="146"/>
+        <UsageCount Value="186"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="manejoarchivo.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="ManejoArchivo"/>
+        <EditorIndex Value="2"/>
+        <TopLine Value="14"/>
+        <CursorPos Y="30"/>
+        <UsageCount Value="186"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="analizadorsintactico.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="AnalizadorSintactico"/>
+        <EditorIndex Value="5"/>
+        <CursorPos Y="87"/>
+        <UsageCount Value="186"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="tas.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="TAS"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="17"/>
+        <CursorPos Y="23"/>
+        <UsageCount Value="143"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="evaluador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Evaluador"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="6"/>
+        <CursorPos X="14" Y="8"/>
+        <UsageCount Value="126"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="interpretador.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="Interpretador"/>
+        <EditorIndex Value="1"/>
+        <CursorPos X="78" Y="17"/>
+        <FoldState Value=" T3L091 PHB0*"/>
+        <UsageCount Value="29"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\programacion_de_af.lpr"/>
+        <UnitName Value="Programacion_de_AF"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="114"/>
+        <CursorPos X="6" Y="137"/>
+        <UsageCount Value="3"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\..\Facultad\Algoritmos\Pascal\Usa_Pila.lpr"/>
+        <UnitName Value="pruebapila"/>
+        <EditorIndex Value="-1"/>
+        <UsageCount Value="1"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\Algoritmos\GitHub\unit_arboles_base.pas"/>
+        <UnitName Value="Unit_Arboles_Base"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="17"/>
+        <CursorPos X="42" Y="17"/>
+        <UsageCount Value="9"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\Algoritmos\GitHub\unit_listados.pas"/>
+        <UnitName Value="Unit_Listados"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="58"/>
+        <CursorPos X="41" Y="100"/>
+        <UsageCount Value="3"/>
+      </Unit>
+      <Unit>
+        <Filename Value="C:\lazarus\fpc\3.2.2\source\rtl\inc\systemh.inc"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="105"/>
+        <CursorPos X="3" Y="117"/>
+        <UsageCount Value="5"/>
+      </Unit>
+      <Unit>
+        <Filename Value="..\..\Algoritmos\validacion_de_datos.pas"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="128"/>
+        <CursorPos X="21" Y="219"/>
+        <UsageCount Value="8"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="29">
+      <Position>
+        <Filename Value="interprete.lpr"/>
+        <Caret Line="2" Column="16"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="17" Column="8" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="interprete.lpr"/>
+        <Caret Line="3" Column="75"/>
+      </Position>
+      <Position>
+        <Filename Value="evaluador.pas"/>
+        <Caret Line="9" Column="19"/>
+      </Position>
+      <Position>
+        <Filename Value="manejoarchivo.pas"/>
+        <Caret Line="21" TopLine="17"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="15" Column="5" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="10" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="9" Column="41"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="13" Column="41" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="21" Column="15" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="33" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="13" Column="25" TopLine="9"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="9" Column="25" TopLine="2"/>
+      </Position>
+      <Position>
+        <Filename Value="interpretador.pas"/>
+        <Caret Line="6" Column="14"/>
+      </Position>
+      <Position>
+        <Filename Value="interprete.lpr"/>
+        <Caret Line="7" Column="23"/>
+      </Position>
+      <Position>
+        <Filename Value="interprete.lpr"/>
+        <Caret Line="8" Column="5"/>
+      </Position>
+      <Position>
+        <Filename Value="tas.pas"/>
+        <Caret Line="207" Column="5" TopLine="161"/>
+      </Position>
+      <Position>
+        <Filename Value="tas.pas"/>
+        <Caret Line="18" Column="36" TopLine="7"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="88" Column="8" TopLine="35"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="97" Column="27" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="90" Column="12" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="98" Column="5" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="96" Column="54" TopLine="41"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="101" Column="56" TopLine="91"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="100" Column="56" TopLine="30"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="116" Column="27" TopLine="101"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="235" Column="57" TopLine="224"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="255" Column="55" TopLine="244"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="22" Column="7" TopLine="15"/>
+      </Position>
+      <Position>
+        <Filename Value="analizadorsintactico.pas"/>
+        <Caret Line="93" Column="125" TopLine="40"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+  </ProjectSession>
+</CONFIG>

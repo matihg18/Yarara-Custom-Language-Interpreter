@@ -1,0 +1,4 @@
+Programa Prueba;
+{
+imprimir("Escribir un programa");
+}.

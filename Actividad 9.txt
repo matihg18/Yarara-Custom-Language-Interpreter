@@ -1,0 +1,196 @@
+Programa Actividad_9;
+Sea
+tamcol:real;
+tamfil:real;
+cantfil:real;
+cantcol:real;
+matriz:[100&100];
+i:real;
+j:real;
+op:real;
+aux:real;
+k:real;
+l:real;
+minfil:real;
+mincol:real;
+buscado:real;
+ordenado:real;
+inifil:real;
+inicol:real;
+div:real;
+tamfilaux:real;
+{
+op:=100;
+
+Mientras op <> 0 Hacer {
+	imprimir("");
+	imprimir("1-Ingresar matriz manualmente");
+	imprimir("2-Ordenar");
+	imprimir("3-Buscar");
+	imprimir("4-Mostrar");
+	imprimir("5-Trasponer");
+	imprimir("6-Imprimir elemento");
+	imprimir("0-Salir");
+	entrada("Elige una opcion:",op);
+	imprimir("");
+	
+	Si op = 1 Entonces {
+		ordenado:=0;
+		tamcol:=100;tamfil:=100;
+		mientras tamcol>=100 or tamfil>=100 hacer{
+			entrada("Ingrese cantidad de columnas:",tamcol);
+			entrada("Ingrese cantidad de filas:",tamfil);
+			imprimir("");
+		si tamcol>100 or tamfil>100 entonces{imprimir("Ingresar menos de 100 filas o columnas");};
+		};
+		i:=1;
+		Mientras i <= tamfil Hacer {
+			j:=1;
+			Mientras j <= tamcol Hacer{
+				imprimir("Ingrese valor para columna ",j ," y fila ",i,":");
+				entrada("",aux);
+				matriz[i&j]:=aux;
+				j:=j+1;	
+			};
+		i:=i+1;	
+		};
+	
+	};
+	Si op = 2 Entonces {
+		Mientras op <> 0 Hacer {
+			imprimir("");
+			imprimir("1-Selection sort");
+			imprimir("2-Bubble sort por filas");
+			imprimir("0-Salir");
+			imprimir("");
+			entrada("Elige una opcion:",op);
+			si op = 2 entonces {
+            ordenado:=1;
+            i := 1;
+            mientras i <= tamfil hacer {
+                j := 1;
+                mientras j < tamcol hacer {
+                    k := 1;
+                    mientras k <= tamcol - j hacer {
+                        si matriz[i&k] > matriz[i& k + 1] entonces {
+                            aux := matriz[i& k];
+                            matriz[i& k] := matriz[i& k + 1];
+                            matriz[i& k + 1] := aux;
+                        };
+                        k := k + 1;
+                    };
+                    j := j + 1;
+                };
+                i := i + 1;
+            };
+
+            
+            i := 1;
+            mientras i <= tamcol hacer {
+                j := 1;
+                mientras j < tamfil hacer {
+                    k := 1;
+                    mientras k <= tamfil - j hacer {
+                        si matriz[k& i] > matriz[k + 1& i] entonces {
+                            aux := matriz[k& i];
+                            matriz[k& i] := matriz[k + 1& i];
+                            matriz[k + 1& i] := aux;
+                        };
+                        k := k + 1;
+                    };
+                    j := j + 1;
+                };
+                i := i + 1;
+            
+    };
+};
+	
+			si op=1 entonces{
+				ordenado:=1;
+				i:=1;
+  				mientras i <= tamfil hacer{
+					j:=1;
+					Mientras j <= tamcol Hacer{
+						mincol := j;
+      						minfil := i;
+						k:=i;
+						mientras k <= tamfil hacer {
+							si k=i entonces{ l:=j+1;} sino{l:=1;};
+								mientras l <= tamcol hacer {
+									si matriz[k&l] < matriz[minfil&mincol] entonces{
+										minfil:=k;
+										mincol:=l;
+										};
+    									l:=l+1;
+								};
+							k:=k+1;
+						};
+					aux:=matriz[i&j];
+					matriz[i&j]:=matriz[minfil&mincol];
+					matriz[minfil&mincol]:=aux;
+					j:=j+1;
+					};
+				i:=i+1;
+  				};	
+			};	
+		};
+	op:=100;
+	};
+	Si op = 3 Entonces {
+		Mientras op <> 0 Hacer {
+			imprimir("");
+			imprimir("1-Secuencial");
+			imprimir("0-Salir");
+			entrada("Elige una opcion",op);
+			imprimir("");
+			si op=1 entonces{
+				entrada("Que elemento desea buscar?",buscado);
+				i:=1;
+				aux:=0;
+				Mientras i <= tamfil Hacer {
+					j:=1;
+					Mientras j <= tamcol Hacer{
+						si matriz[i&j]=buscado entonces{
+							imprimir("El elemento se encuentra en:","[",i,",",j,"]");
+							aux:=1;
+						};
+						j:=j+1;			
+					};
+				i:=i+1;	
+				
+				};
+			si aux=0 entonces{ imprimir("El elemento no fue encontrado");};		
+			};
+			
+				
+		};
+	op:=100;
+	};
+	
+	Si op = 4 Entonces { 
+	i:=1;
+		Mientras i <= tamfil Hacer {
+		j:=1;
+		Mientras j <= tamcol Hacer{
+			aux:=matriz[i&j];
+			imprimir("[",i,",",j,"]",":",aux);
+			j:=j+1;			
+			};
+		i:=i+1;	
+		};
+	};
+	
+	Si op = 5 Entonces {
+		matriz:=Trasponer(matriz);
+		tamfilaux:=tamfil;
+		tamfil:=tamcol;
+		tamcol:=tamfilaux;
+		};
+	si op = 6 entonces{
+		entrada("Ingrese fila en la cual se encuentra el elemento:",i);
+		entrada("Ingrese columna en la cual se encuentra el elemento:",j);
+		imprimir("El elemento es: ",matriz[i&j]);
+	};
+
+};
+}.
